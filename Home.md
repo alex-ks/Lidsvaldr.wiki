@@ -1,1 +1,1 @@
-Welcome to the Lidsvaldr wiki!
+Welcome to the Liðsvaldr wiki!
