@@ -1,12 +1,12 @@
 <a name='contents'></a>
 # Contents [#](#contents 'Go To Here')
 
-- [AbstractValueSource\`1](#T-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource`1 'Lidsvaldr.WorkflowComponents.Abstracts.AbstractValueSource`1')
-  - [Exhaustible](#P-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource`1-Exhaustible 'Lidsvaldr.WorkflowComponents.Abstracts.AbstractValueSource`1.Exhaustible')
-  - [IsExhausted](#P-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource`1-IsExhausted 'Lidsvaldr.WorkflowComponents.Abstracts.AbstractValueSource`1.IsExhausted')
-  - [IsValueReady](#P-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource`1-IsValueReady 'Lidsvaldr.WorkflowComponents.Abstracts.AbstractValueSource`1.IsValueReady')
-  - [ValueType](#P-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource`1-Lidsvaldr#WorkflowComponents#IValueSource#ValueType 'Lidsvaldr.WorkflowComponents.Abstracts.AbstractValueSource`1.Lidsvaldr#WorkflowComponents#IValueSource#ValueType')
-  - [Pull(value)](#M-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource`1-Pull-`0@- 'Lidsvaldr.WorkflowComponents.Abstracts.AbstractValueSource`1.Pull(`0@)')
+- [AbstractValueSource\<T>](#T-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource<T> 'Lidsvaldr.WorkflowComponents.Abstracts.AbstractValueSource<T>')
+  - [Exhaustible](#P-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource<T>-Exhaustible 'Lidsvaldr.WorkflowComponents.Abstracts.AbstractValueSource<T>.Exhaustible')
+  - [IsExhausted](#P-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource<T>-IsExhausted 'Lidsvaldr.WorkflowComponents.Abstracts.AbstractValueSource<T>.IsExhausted')
+  - [IsValueReady](#P-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource<T>-IsValueReady 'Lidsvaldr.WorkflowComponents.Abstracts.AbstractValueSource<T>.IsValueReady')
+  - [Lidsvaldr#WorkflowComponents#IValueSource#ValueType](#P-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource<T>-Lidsvaldr#WorkflowComponents#IValueSource#ValueType 'Lidsvaldr.WorkflowComponents.Abstracts.AbstractValueSource<T>.Lidsvaldr#WorkflowComponents#IValueSource#ValueType')
+  - [Pull(value)](#M-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource<T>-Pull-`0@- 'Lidsvaldr.WorkflowComponents.Abstracts.AbstractValueSource<T>.Pull(`0@)')
 - [ComponentsResources](#T-Lidsvaldr-WorkflowComponents-ComponentsResources 'Lidsvaldr.WorkflowComponents.ComponentsResources')
   - [Culture](#P-Lidsvaldr-WorkflowComponents-ComponentsResources-Culture 'Lidsvaldr.WorkflowComponents.ComponentsResources.Culture')
   - [ExecutionException](#P-Lidsvaldr-WorkflowComponents-ComponentsResources-ExecutionException 'Lidsvaldr.WorkflowComponents.ComponentsResources.ExecutionException')
@@ -14,25 +14,25 @@
   - [InvalidInputDelegate](#P-Lidsvaldr-WorkflowComponents-ComponentsResources-InvalidInputDelegate 'Lidsvaldr.WorkflowComponents.ComponentsResources.InvalidInputDelegate')
   - [ResourceManager](#P-Lidsvaldr-WorkflowComponents-ComponentsResources-ResourceManager 'Lidsvaldr.WorkflowComponents.ComponentsResources.ResourceManager')
   - [ThreadLimitMustBePositive](#P-Lidsvaldr-WorkflowComponents-ComponentsResources-ThreadLimitMustBePositive 'Lidsvaldr.WorkflowComponents.ComponentsResources.ThreadLimitMustBePositive')
-- [ConstSource\`1](#T-Lidsvaldr-WorkflowComponents-Arguments-ConstSource`1 'Lidsvaldr.WorkflowComponents.Arguments.ConstSource`1')
-  - [#ctor(value,exhaustible)](#M-Lidsvaldr-WorkflowComponents-Arguments-ConstSource`1-#ctor-`0,System-Boolean- 'Lidsvaldr.WorkflowComponents.Arguments.ConstSource`1.#ctor(`0,System.Boolean)')
-  - [_exhausted](#F-Lidsvaldr-WorkflowComponents-Arguments-ConstSource`1-_exhausted 'Lidsvaldr.WorkflowComponents.Arguments.ConstSource`1._exhausted')
-  - [_exhaustible](#F-Lidsvaldr-WorkflowComponents-Arguments-ConstSource`1-_exhaustible 'Lidsvaldr.WorkflowComponents.Arguments.ConstSource`1._exhaustible')
-  - [_value](#F-Lidsvaldr-WorkflowComponents-Arguments-ConstSource`1-_value 'Lidsvaldr.WorkflowComponents.Arguments.ConstSource`1._value')
-  - [Exhaustible](#P-Lidsvaldr-WorkflowComponents-Arguments-ConstSource`1-Exhaustible 'Lidsvaldr.WorkflowComponents.Arguments.ConstSource`1.Exhaustible')
-  - [IsExhausted](#P-Lidsvaldr-WorkflowComponents-Arguments-ConstSource`1-IsExhausted 'Lidsvaldr.WorkflowComponents.Arguments.ConstSource`1.IsExhausted')
-  - [IsValueReady](#P-Lidsvaldr-WorkflowComponents-Arguments-ConstSource`1-IsValueReady 'Lidsvaldr.WorkflowComponents.Arguments.ConstSource`1.IsValueReady')
-  - [Pull(value)](#M-Lidsvaldr-WorkflowComponents-Arguments-ConstSource`1-Pull-`0@- 'Lidsvaldr.WorkflowComponents.Arguments.ConstSource`1.Pull(`0@)')
-- [EnumerableSource\`1](#T-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource`1 'Lidsvaldr.WorkflowComponents.Arguments.EnumerableSource`1')
-  - [#ctor(enumerable,exhaustible)](#M-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource`1-#ctor-System-Collections-Generic-IEnumerable{`0},System-Boolean- 'Lidsvaldr.WorkflowComponents.Arguments.EnumerableSource`1.#ctor(System.Collections.Generic.IEnumerable{`0},System.Boolean)')
-  - [_enumerator](#F-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource`1-_enumerator 'Lidsvaldr.WorkflowComponents.Arguments.EnumerableSource`1._enumerator')
-  - [_exhausted](#F-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource`1-_exhausted 'Lidsvaldr.WorkflowComponents.Arguments.EnumerableSource`1._exhausted')
-  - [_exhaustible](#F-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource`1-_exhaustible 'Lidsvaldr.WorkflowComponents.Arguments.EnumerableSource`1._exhaustible')
-  - [_hasNext](#F-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource`1-_hasNext 'Lidsvaldr.WorkflowComponents.Arguments.EnumerableSource`1._hasNext')
-  - [Exhaustible](#P-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource`1-Exhaustible 'Lidsvaldr.WorkflowComponents.Arguments.EnumerableSource`1.Exhaustible')
-  - [IsExhausted](#P-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource`1-IsExhausted 'Lidsvaldr.WorkflowComponents.Arguments.EnumerableSource`1.IsExhausted')
-  - [IsValueReady](#P-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource`1-IsValueReady 'Lidsvaldr.WorkflowComponents.Arguments.EnumerableSource`1.IsValueReady')
-  - [Pull(value)](#M-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource`1-Pull-`0@- 'Lidsvaldr.WorkflowComponents.Arguments.EnumerableSource`1.Pull(`0@)')
+- [ConstSource\<T>](#T-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T> 'Lidsvaldr.WorkflowComponents.Arguments.ConstSource<T>')
+  - [#ctor(value,exhaustible)](#M-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-#ctor-`0,System-Boolean- 'Lidsvaldr.WorkflowComponents.Arguments.ConstSource<T>.#ctor(`0,System.Boolean)')
+  - [_exhausted](#F-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-_exhausted 'Lidsvaldr.WorkflowComponents.Arguments.ConstSource<T>._exhausted')
+  - [_exhaustible](#F-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-_exhaustible 'Lidsvaldr.WorkflowComponents.Arguments.ConstSource<T>._exhaustible')
+  - [_value](#F-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-_value 'Lidsvaldr.WorkflowComponents.Arguments.ConstSource<T>._value')
+  - [Exhaustible](#P-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-Exhaustible 'Lidsvaldr.WorkflowComponents.Arguments.ConstSource<T>.Exhaustible')
+  - [IsExhausted](#P-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-IsExhausted 'Lidsvaldr.WorkflowComponents.Arguments.ConstSource<T>.IsExhausted')
+  - [IsValueReady](#P-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-IsValueReady 'Lidsvaldr.WorkflowComponents.Arguments.ConstSource<T>.IsValueReady')
+  - [Pull(value)](#M-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-Pull-`0@- 'Lidsvaldr.WorkflowComponents.Arguments.ConstSource<T>.Pull(`0@)')
+- [EnumerableSource\<T>](#T-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T> 'Lidsvaldr.WorkflowComponents.Arguments.EnumerableSource<T>')
+  - [#ctor(enumerable,exhaustible)](#M-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-#ctor-System-Collections-Generic-IEnumerable{`0},System-Boolean- 'Lidsvaldr.WorkflowComponents.Arguments.EnumerableSource<T>.#ctor(System.Collections.Generic.IEnumerable{`0},System.Boolean)')
+  - [_enumerator](#F-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-_enumerator 'Lidsvaldr.WorkflowComponents.Arguments.EnumerableSource<T>._enumerator')
+  - [_exhausted](#F-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-_exhausted 'Lidsvaldr.WorkflowComponents.Arguments.EnumerableSource<T>._exhausted')
+  - [_exhaustible](#F-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-_exhaustible 'Lidsvaldr.WorkflowComponents.Arguments.EnumerableSource<T>._exhaustible')
+  - [_hasNext](#F-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-_hasNext 'Lidsvaldr.WorkflowComponents.Arguments.EnumerableSource<T>._hasNext')
+  - [Exhaustible](#P-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-Exhaustible 'Lidsvaldr.WorkflowComponents.Arguments.EnumerableSource<T>.Exhaustible')
+  - [IsExhausted](#P-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-IsExhausted 'Lidsvaldr.WorkflowComponents.Arguments.EnumerableSource<T>.IsExhausted')
+  - [IsValueReady](#P-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-IsValueReady 'Lidsvaldr.WorkflowComponents.Arguments.EnumerableSource<T>.IsValueReady')
+  - [Pull(value)](#M-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-Pull-`0@- 'Lidsvaldr.WorkflowComponents.Arguments.EnumerableSource<T>.Pull(`0@)')
 - [ExecutionException](#T-Lidsvaldr-WorkflowComponents-Utility-ExecutionException 'Lidsvaldr.WorkflowComponents.Utility.ExecutionException')
   - [#ctor(source,args,inner)](#M-Lidsvaldr-WorkflowComponents-Utility-ExecutionException-#ctor-System-String,System-Object[],System-Exception- 'Lidsvaldr.WorkflowComponents.Utility.ExecutionException.#ctor(System.String,System.Object[],System.Exception)')
   - [_args](#F-Lidsvaldr-WorkflowComponents-Utility-ExecutionException-_args 'Lidsvaldr.WorkflowComponents.Utility.ExecutionException._args')
@@ -44,13 +44,13 @@
   - [IsValueReady](#P-Lidsvaldr-WorkflowComponents-IValueSource-IsValueReady 'Lidsvaldr.WorkflowComponents.IValueSource.IsValueReady')
   - [ValueType](#P-Lidsvaldr-WorkflowComponents-IValueSource-ValueType 'Lidsvaldr.WorkflowComponents.IValueSource.ValueType')
   - [Pull(value)](#M-Lidsvaldr-WorkflowComponents-IValueSource-Pull-System-Object@- 'Lidsvaldr.WorkflowComponents.IValueSource.Pull(System.Object@)')
-- [NodeArgumentArray\`1](#T-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray`1 'Lidsvaldr.WorkflowComponents.Utility.NodeArgumentArray`1')
-  - [#ctor(array)](#M-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray`1-#ctor-`0[]- 'Lidsvaldr.WorkflowComponents.Utility.NodeArgumentArray`1.#ctor(`0[])')
-  - [_array](#F-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray`1-_array 'Lidsvaldr.WorkflowComponents.Utility.NodeArgumentArray`1._array')
-  - [Item](#P-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray`1-Item-System-Int32- 'Lidsvaldr.WorkflowComponents.Utility.NodeArgumentArray`1.Item(System.Int32)')
-  - [Length](#P-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray`1-Length 'Lidsvaldr.WorkflowComponents.Utility.NodeArgumentArray`1.Length')
-  - [GetEnumerator()](#M-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray`1-GetEnumerator 'Lidsvaldr.WorkflowComponents.Utility.NodeArgumentArray`1.GetEnumerator')
-  - [System#Collections#IEnumerable#GetEnumerator()](#M-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray`1-System#Collections#IEnumerable#GetEnumerator 'Lidsvaldr.WorkflowComponents.Utility.NodeArgumentArray`1.System#Collections#IEnumerable#GetEnumerator')
+- [NodeArgumentArray\<T>](#T-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T> 'Lidsvaldr.WorkflowComponents.Utility.NodeArgumentArray<T>')
+  - [#ctor(array)](#M-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>-#ctor-`0[]- 'Lidsvaldr.WorkflowComponents.Utility.NodeArgumentArray<T>.#ctor(`0[])')
+  - [_array](#F-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>-_array 'Lidsvaldr.WorkflowComponents.Utility.NodeArgumentArray<T>._array')
+  - [Item](#P-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>-Item-System-Int32- 'Lidsvaldr.WorkflowComponents.Utility.NodeArgumentArray<T>.Item(System.Int32)')
+  - [Length](#P-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>-Length 'Lidsvaldr.WorkflowComponents.Utility.NodeArgumentArray<T>.Length')
+  - [GetEnumerator()](#M-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>-GetEnumerator 'Lidsvaldr.WorkflowComponents.Utility.NodeArgumentArray<T>.GetEnumerator')
+  - [System#Collections#IEnumerable#GetEnumerator()](#M-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>-System#Collections#IEnumerable#GetEnumerator 'Lidsvaldr.WorkflowComponents.Utility.NodeArgumentArray<T>.System#Collections#IEnumerable#GetEnumerator')
 - [NodeExecuter](#T-Lidsvaldr-WorkflowComponents-Executer-NodeExecuter 'Lidsvaldr.WorkflowComponents.Executer.NodeExecuter')
   - [#ctor(d,threadLimit,name)](#M-Lidsvaldr-WorkflowComponents-Executer-NodeExecuter-#ctor-System-Delegate,System-Int32,System-String- 'Lidsvaldr.WorkflowComponents.Executer.NodeExecuter.#ctor(System.Delegate,System.Int32,System.String)')
   - [_activeTasks](#F-Lidsvaldr-WorkflowComponents-Executer-NodeExecuter-_activeTasks 'Lidsvaldr.WorkflowComponents.Executer.NodeExecuter._activeTasks')
@@ -72,9 +72,9 @@
   - [TryExecute()](#M-Lidsvaldr-WorkflowComponents-Executer-NodeExecuter-TryExecute 'Lidsvaldr.WorkflowComponents.Executer.NodeExecuter.TryExecute')
 - [NodeExtensions](#T-Lidsvaldr-WorkflowComponents-Arguments-NodeExtensions 'Lidsvaldr.WorkflowComponents.Arguments.NodeExtensions')
   - [Add(input,output)](#M-Lidsvaldr-WorkflowComponents-Arguments-NodeExtensions-Add-Lidsvaldr-WorkflowComponents-Arguments-NodeInput,Lidsvaldr-WorkflowComponents-Arguments-NodeOutput- 'Lidsvaldr.WorkflowComponents.Arguments.NodeExtensions.Add(Lidsvaldr.WorkflowComponents.Arguments.NodeInput,Lidsvaldr.WorkflowComponents.Arguments.NodeOutput)')
-  - [Add\`\`1(input,constant,exhaustible)](#M-Lidsvaldr-WorkflowComponents-Arguments-NodeExtensions-Add``1-Lidsvaldr-WorkflowComponents-Arguments-NodeInput,``0,System-Boolean- 'Lidsvaldr.WorkflowComponents.Arguments.NodeExtensions.Add``1(Lidsvaldr.WorkflowComponents.Arguments.NodeInput,``0,System.Boolean)')
-  - [Add\`\`1(input,collection,exhaustible)](#M-Lidsvaldr-WorkflowComponents-Arguments-NodeExtensions-Add``1-Lidsvaldr-WorkflowComponents-Arguments-NodeInput,System-Collections-Generic-IEnumerable{``0},System-Boolean- 'Lidsvaldr.WorkflowComponents.Arguments.NodeExtensions.Add``1(Lidsvaldr.WorkflowComponents.Arguments.NodeInput,System.Collections.Generic.IEnumerable{``0},System.Boolean)')
-  - [Terminate\`\`1(output)](#M-Lidsvaldr-WorkflowComponents-Arguments-NodeExtensions-Terminate``1-Lidsvaldr-WorkflowComponents-Arguments-NodeOutput- 'Lidsvaldr.WorkflowComponents.Arguments.NodeExtensions.Terminate``1(Lidsvaldr.WorkflowComponents.Arguments.NodeOutput)')
+  - [Add\`\<T>(input,constant,exhaustible)](#M-Lidsvaldr-WorkflowComponents-Arguments-NodeExtensions-Add`<T>-Lidsvaldr-WorkflowComponents-Arguments-NodeInput,``0,System-Boolean- 'Lidsvaldr.WorkflowComponents.Arguments.NodeExtensions.Add`<T>(Lidsvaldr.WorkflowComponents.Arguments.NodeInput,``0,System.Boolean)')
+  - [Add\`\<T>(input,collection,exhaustible)](#M-Lidsvaldr-WorkflowComponents-Arguments-NodeExtensions-Add`<T>-Lidsvaldr-WorkflowComponents-Arguments-NodeInput,System-Collections-Generic-IEnumerable{``0},System-Boolean- 'Lidsvaldr.WorkflowComponents.Arguments.NodeExtensions.Add`<T>(Lidsvaldr.WorkflowComponents.Arguments.NodeInput,System.Collections.Generic.IEnumerable{``0},System.Boolean)')
+  - [Terminate\`\<T>(output)](#M-Lidsvaldr-WorkflowComponents-Arguments-NodeExtensions-Terminate`<T>-Lidsvaldr-WorkflowComponents-Arguments-NodeOutput- 'Lidsvaldr.WorkflowComponents.Arguments.NodeExtensions.Terminate`<T>(Lidsvaldr.WorkflowComponents.Arguments.NodeOutput)')
   - [ToNode(d,threadLimit,name)](#M-Lidsvaldr-WorkflowComponents-Arguments-NodeExtensions-ToNode-System-Delegate,System-Int32,System-String- 'Lidsvaldr.WorkflowComponents.Arguments.NodeExtensions.ToNode(System.Delegate,System.Int32,System.String)')
 - [NodeInput](#T-Lidsvaldr-WorkflowComponents-Arguments-NodeInput 'Lidsvaldr.WorkflowComponents.Arguments.NodeInput')
   - [#ctor(t)](#M-Lidsvaldr-WorkflowComponents-Arguments-NodeInput-#ctor-System-Type- 'Lidsvaldr.WorkflowComponents.Arguments.NodeInput.#ctor(System.Type)')
@@ -110,17 +110,17 @@
   - [InitQueues(size)](#M-Lidsvaldr-WorkflowComponents-Arguments-NodeOutput-InitQueues-System-Int32- 'Lidsvaldr.WorkflowComponents.Arguments.NodeOutput.InitQueues(System.Int32)')
   - [TakeValueSource()](#M-Lidsvaldr-WorkflowComponents-Arguments-NodeOutput-TakeValueSource 'Lidsvaldr.WorkflowComponents.Arguments.NodeOutput.TakeValueSource')
   - [TryPush(value)](#M-Lidsvaldr-WorkflowComponents-Arguments-NodeOutput-TryPush-System-Object- 'Lidsvaldr.WorkflowComponents.Arguments.NodeOutput.TryPush(System.Object)')
-- [NotifyingQueue\`1](#T-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue`1 'Lidsvaldr.WorkflowComponents.Utility.NotifyingQueue`1')
-  - [#ctor(maxSize)](#M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue`1-#ctor-System-Int32- 'Lidsvaldr.WorkflowComponents.Utility.NotifyingQueue`1.#ctor(System.Int32)')
-  - [_lockGuard](#F-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue`1-_lockGuard 'Lidsvaldr.WorkflowComponents.Utility.NotifyingQueue`1._lockGuard')
-  - [_queue](#F-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue`1-_queue 'Lidsvaldr.WorkflowComponents.Utility.NotifyingQueue`1._queue')
-  - [_queueLocked](#F-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue`1-_queueLocked 'Lidsvaldr.WorkflowComponents.Utility.NotifyingQueue`1._queueLocked')
-  - [_size](#F-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue`1-_size 'Lidsvaldr.WorkflowComponents.Utility.NotifyingQueue`1._size')
-  - [IsLocked](#P-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue`1-IsLocked 'Lidsvaldr.WorkflowComponents.Utility.NotifyingQueue`1.IsLocked')
-  - [MaxSize](#P-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue`1-MaxSize 'Lidsvaldr.WorkflowComponents.Utility.NotifyingQueue`1.MaxSize')
-  - [Empty()](#M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue`1-Empty 'Lidsvaldr.WorkflowComponents.Utility.NotifyingQueue`1.Empty')
-  - [TryDequeue(value)](#M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue`1-TryDequeue-`0@- 'Lidsvaldr.WorkflowComponents.Utility.NotifyingQueue`1.TryDequeue(`0@)')
-  - [TryEnqueue(value)](#M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue`1-TryEnqueue-`0- 'Lidsvaldr.WorkflowComponents.Utility.NotifyingQueue`1.TryEnqueue(`0)')
+- [NotifyingQueue\<T>](#T-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T> 'Lidsvaldr.WorkflowComponents.Utility.NotifyingQueue<T>')
+  - [#ctor(maxSize)](#M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-#ctor-System-Int32- 'Lidsvaldr.WorkflowComponents.Utility.NotifyingQueue<T>.#ctor(System.Int32)')
+  - [_lockGuard](#F-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-_lockGuard 'Lidsvaldr.WorkflowComponents.Utility.NotifyingQueue<T>._lockGuard')
+  - [_queue](#F-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-_queue 'Lidsvaldr.WorkflowComponents.Utility.NotifyingQueue<T>._queue')
+  - [_queueLocked](#F-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-_queueLocked 'Lidsvaldr.WorkflowComponents.Utility.NotifyingQueue<T>._queueLocked')
+  - [_size](#F-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-_size 'Lidsvaldr.WorkflowComponents.Utility.NotifyingQueue<T>._size')
+  - [IsLocked](#P-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-IsLocked 'Lidsvaldr.WorkflowComponents.Utility.NotifyingQueue<T>.IsLocked')
+  - [MaxSize](#P-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-MaxSize 'Lidsvaldr.WorkflowComponents.Utility.NotifyingQueue<T>.MaxSize')
+  - [Empty()](#M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-Empty 'Lidsvaldr.WorkflowComponents.Utility.NotifyingQueue<T>.Empty')
+  - [TryDequeue(value)](#M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-TryDequeue-`0@- 'Lidsvaldr.WorkflowComponents.Utility.NotifyingQueue<T>.TryDequeue(`0@)')
+  - [TryEnqueue(value)](#M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-TryEnqueue-`0- 'Lidsvaldr.WorkflowComponents.Utility.NotifyingQueue<T>.TryEnqueue(`0)')
 - [OutputSource](#T-Lidsvaldr-WorkflowComponents-Arguments-OutputSource 'Lidsvaldr.WorkflowComponents.Arguments.OutputSource')
   - [_queue](#F-Lidsvaldr-WorkflowComponents-Arguments-OutputSource-_queue 'Lidsvaldr.WorkflowComponents.Arguments.OutputSource._queue')
   - [_valueType](#F-Lidsvaldr-WorkflowComponents-Arguments-OutputSource-_valueType 'Lidsvaldr.WorkflowComponents.Arguments.OutputSource._valueType')
@@ -132,27 +132,27 @@
   - [Pull(value)](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputSource-Pull-System-Object@- 'Lidsvaldr.WorkflowComponents.Arguments.OutputSource.Pull(System.Object@)')
   - [QueueUnlocked()](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputSource-QueueUnlocked 'Lidsvaldr.WorkflowComponents.Arguments.OutputSource.QueueUnlocked')
   - [ValueEnqueued()](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputSource-ValueEnqueued 'Lidsvaldr.WorkflowComponents.Arguments.OutputSource.ValueEnqueued')
-- [OutputTerminator\`1](#T-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1 'Lidsvaldr.WorkflowComponents.Arguments.OutputTerminator`1')
-  - [_lockGuard](#F-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-_lockGuard 'Lidsvaldr.WorkflowComponents.Arguments.OutputTerminator`1._lockGuard')
-  - [_results](#F-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-_results 'Lidsvaldr.WorkflowComponents.Arguments.OutputTerminator`1._results')
-  - [_sources](#F-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-_sources 'Lidsvaldr.WorkflowComponents.Arguments.OutputTerminator`1._sources')
-  - [Add(output)](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-Add-Lidsvaldr-WorkflowComponents-Arguments-NodeOutput- 'Lidsvaldr.WorkflowComponents.Arguments.OutputTerminator`1.Add(Lidsvaldr.WorkflowComponents.Arguments.NodeOutput)')
-  - [DecrementCounters()](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-DecrementCounters 'Lidsvaldr.WorkflowComponents.Arguments.OutputTerminator`1.DecrementCounters')
-  - [Exceptions()](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-Exceptions 'Lidsvaldr.WorkflowComponents.Arguments.OutputTerminator`1.Exceptions')
-  - [GenericWaitForResults(resultsCount,waitFunction)](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-GenericWaitForResults-System-Int32,System-Action{System-Func{System-Int32}}- 'Lidsvaldr.WorkflowComponents.Arguments.OutputTerminator`1.GenericWaitForResults(System.Int32,System.Action{System.Func{System.Int32}})')
-  - [RegisterException(e)](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-RegisterException-System-Exception- 'Lidsvaldr.WorkflowComponents.Arguments.OutputTerminator`1.RegisterException(System.Exception)')
-  - [Results()](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-Results 'Lidsvaldr.WorkflowComponents.Arguments.OutputTerminator`1.Results')
-  - [TryTakeValue(source)](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-TryTakeValue-Lidsvaldr-WorkflowComponents-IValueSource- 'Lidsvaldr.WorkflowComponents.Arguments.OutputTerminator`1.TryTakeValue(Lidsvaldr.WorkflowComponents.IValueSource)')
-  - [WaitForResults(resultsCount)](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-WaitForResults-System-Int32- 'Lidsvaldr.WorkflowComponents.Arguments.OutputTerminator`1.WaitForResults(System.Int32)')
-  - [WaitForResults(resultsCount,timeout)](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-WaitForResults-System-Int32,System-TimeSpan- 'Lidsvaldr.WorkflowComponents.Arguments.OutputTerminator`1.WaitForResults(System.Int32,System.TimeSpan)')
-  - [WaitForResults(resultsCount,millisecondsTimeout)](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-WaitForResults-System-Int32,System-Int32- 'Lidsvaldr.WorkflowComponents.Arguments.OutputTerminator`1.WaitForResults(System.Int32,System.Int32)')
+- [OutputTerminator\<T>](#T-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T> 'Lidsvaldr.WorkflowComponents.Arguments.OutputTerminator<T>')
+  - [_lockGuard](#F-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-_lockGuard 'Lidsvaldr.WorkflowComponents.Arguments.OutputTerminator<T>._lockGuard')
+  - [_results](#F-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-_results 'Lidsvaldr.WorkflowComponents.Arguments.OutputTerminator<T>._results')
+  - [_sources](#F-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-_sources 'Lidsvaldr.WorkflowComponents.Arguments.OutputTerminator<T>._sources')
+  - [Add(output)](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-Add-Lidsvaldr-WorkflowComponents-Arguments-NodeOutput- 'Lidsvaldr.WorkflowComponents.Arguments.OutputTerminator<T>.Add(Lidsvaldr.WorkflowComponents.Arguments.NodeOutput)')
+  - [DecrementCounters()](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-DecrementCounters 'Lidsvaldr.WorkflowComponents.Arguments.OutputTerminator<T>.DecrementCounters')
+  - [Exceptions()](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-Exceptions 'Lidsvaldr.WorkflowComponents.Arguments.OutputTerminator<T>.Exceptions')
+  - [GenericWaitForResults(resultsCount,waitFunction)](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-GenericWaitForResults-System-Int32,System-Action{System-Func{System-Int32}}- 'Lidsvaldr.WorkflowComponents.Arguments.OutputTerminator<T>.GenericWaitForResults(System.Int32,System.Action{System.Func{System.Int32}})')
+  - [RegisterException(e)](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-RegisterException-System-Exception- 'Lidsvaldr.WorkflowComponents.Arguments.OutputTerminator<T>.RegisterException(System.Exception)')
+  - [Results()](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-Results 'Lidsvaldr.WorkflowComponents.Arguments.OutputTerminator<T>.Results')
+  - [TryTakeValue(source)](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-TryTakeValue-Lidsvaldr-WorkflowComponents-IValueSource- 'Lidsvaldr.WorkflowComponents.Arguments.OutputTerminator<T>.TryTakeValue(Lidsvaldr.WorkflowComponents.IValueSource)')
+  - [WaitForResults(resultsCount)](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-WaitForResults-System-Int32- 'Lidsvaldr.WorkflowComponents.Arguments.OutputTerminator<T>.WaitForResults(System.Int32)')
+  - [WaitForResults(resultsCount,timeout)](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-WaitForResults-System-Int32,System-TimeSpan- 'Lidsvaldr.WorkflowComponents.Arguments.OutputTerminator<T>.WaitForResults(System.Int32,System.TimeSpan)')
+  - [WaitForResults(resultsCount,millisecondsTimeout)](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-WaitForResults-System-Int32,System-Int32- 'Lidsvaldr.WorkflowComponents.Arguments.OutputTerminator<T>.WaitForResults(System.Int32,System.Int32)')
 - [QueueSizes](#T-Lidsvaldr-WorkflowComponents-Utility-QueueSizes 'Lidsvaldr.WorkflowComponents.Utility.QueueSizes')
 
 <a name='assembly'></a>
 # Lidsvaldr.WorkflowComponents [#](#assembly 'Go To Here') [=](#contents 'Back To Contents')
 
-<a name='T-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource`1'></a>
-## AbstractValueSource\`1 [#](#T-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource`1 'Go To Here') [=](#contents 'Back To Contents')
+<a name='T-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource<T>'></a>
+## AbstractValueSource\<T> [#](#T-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource<T> 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Namespace
 
@@ -168,36 +168,36 @@ Represents an abstract class for input source entity.
 | ---- | ----------- |
 | T | Type of source value. |
 
-<a name='P-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource`1-Exhaustible'></a>
-### Exhaustible `property` [#](#P-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource`1-Exhaustible 'Go To Here') [=](#contents 'Back To Contents')
+<a name='P-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource<T>-Exhaustible'></a>
+### Exhaustible `property` [#](#P-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource<T>-Exhaustible 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
 Configures whether source will be exhaustible.
 
-<a name='P-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource`1-IsExhausted'></a>
-### IsExhausted `property` [#](#P-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource`1-IsExhausted 'Go To Here') [=](#contents 'Back To Contents')
+<a name='P-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource<T>-IsExhausted'></a>
+### IsExhausted `property` [#](#P-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource<T>-IsExhausted 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
 Indicates whether source value is exhausted.
 
-<a name='P-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource`1-IsValueReady'></a>
-### IsValueReady `property` [#](#P-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource`1-IsValueReady 'Go To Here') [=](#contents 'Back To Contents')
+<a name='P-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource<T>-IsValueReady'></a>
+### IsValueReady `property` [#](#P-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource<T>-IsValueReady 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
 Indicates whether source value is ready to be pulled.
 
-<a name='P-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource`1-ValueType'></a>
-### ValueType `property` [#](#P-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource`1-Lidsvaldr#WorkflowComponents#IValueSource#ValueType 'Go To Here') [=](#contents 'Back To Contents')
+<a name='P-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource<T>-Lidsvaldr#WorkflowComponents#IValueSource#ValueType'></a>
+### Lidsvaldr#WorkflowComponents#IValueSource#ValueType `property` [#](#P-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource<T>-Lidsvaldr#WorkflowComponents#IValueSource#ValueType 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
 Type of source value.
 
-<a name='M-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource`1-Pull-`0@-'></a>
-### Pull(value) `method` [#](#M-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource`1-Pull-`0@- 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource<T>-Pull-`0@-'></a>
+### Pull(value) `method` [#](#M-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource<T>-Pull-`0@- 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -266,8 +266,8 @@ Returns the cached ResourceManager instance used by this class.
 
 Looks up a localized string similar to Thread limit must be positive.
 
-<a name='T-Lidsvaldr-WorkflowComponents-Arguments-ConstSource`1'></a>
-## ConstSource\`1 [#](#T-Lidsvaldr-WorkflowComponents-Arguments-ConstSource`1 'Go To Here') [=](#contents 'Back To Contents')
+<a name='T-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>'></a>
+## ConstSource\<T> [#](#T-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T> 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Namespace
 
@@ -283,8 +283,8 @@ Input source entity that contains constant value.
 | ---- | ----------- |
 | T | Type of value. |
 
-<a name='M-Lidsvaldr-WorkflowComponents-Arguments-ConstSource`1-#ctor-`0,System-Boolean-'></a>
-### #ctor(value,exhaustible) `constructor` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-ConstSource`1-#ctor-`0,System-Boolean- 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-#ctor-`0,System-Boolean-'></a>
+### #ctor(value,exhaustible) `constructor` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-#ctor-`0,System-Boolean- 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -297,50 +297,50 @@ Class constructor.
 | value | [\`0](#T-`0 '`0') | Source value. |
 | exhaustible | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | Configures whether source will be exhaustible. |
 
-<a name='F-Lidsvaldr-WorkflowComponents-Arguments-ConstSource`1-_exhausted'></a>
-### _exhausted `constants` [#](#F-Lidsvaldr-WorkflowComponents-Arguments-ConstSource`1-_exhausted 'Go To Here') [=](#contents 'Back To Contents')
+<a name='F-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-_exhausted'></a>
+### _exhausted `constants` [#](#F-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-_exhausted 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
 Indicates whether source value is exhaused.
 
-<a name='F-Lidsvaldr-WorkflowComponents-Arguments-ConstSource`1-_exhaustible'></a>
-### _exhaustible `constants` [#](#F-Lidsvaldr-WorkflowComponents-Arguments-ConstSource`1-_exhaustible 'Go To Here') [=](#contents 'Back To Contents')
+<a name='F-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-_exhaustible'></a>
+### _exhaustible `constants` [#](#F-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-_exhaustible 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
 Indicates whether source will be exhaustible.
 
-<a name='F-Lidsvaldr-WorkflowComponents-Arguments-ConstSource`1-_value'></a>
-### _value `constants` [#](#F-Lidsvaldr-WorkflowComponents-Arguments-ConstSource`1-_value 'Go To Here') [=](#contents 'Back To Contents')
+<a name='F-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-_value'></a>
+### _value `constants` [#](#F-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-_value 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
 Source value.
 
-<a name='P-Lidsvaldr-WorkflowComponents-Arguments-ConstSource`1-Exhaustible'></a>
-### Exhaustible `property` [#](#P-Lidsvaldr-WorkflowComponents-Arguments-ConstSource`1-Exhaustible 'Go To Here') [=](#contents 'Back To Contents')
+<a name='P-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-Exhaustible'></a>
+### Exhaustible `property` [#](#P-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-Exhaustible 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
 Configures whether source will be exhaustible.
 
-<a name='P-Lidsvaldr-WorkflowComponents-Arguments-ConstSource`1-IsExhausted'></a>
-### IsExhausted `property` [#](#P-Lidsvaldr-WorkflowComponents-Arguments-ConstSource`1-IsExhausted 'Go To Here') [=](#contents 'Back To Contents')
+<a name='P-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-IsExhausted'></a>
+### IsExhausted `property` [#](#P-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-IsExhausted 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
 Indicates whether source value is exhaused.
 
-<a name='P-Lidsvaldr-WorkflowComponents-Arguments-ConstSource`1-IsValueReady'></a>
-### IsValueReady `property` [#](#P-Lidsvaldr-WorkflowComponents-Arguments-ConstSource`1-IsValueReady 'Go To Here') [=](#contents 'Back To Contents')
+<a name='P-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-IsValueReady'></a>
+### IsValueReady `property` [#](#P-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-IsValueReady 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
 Indicates whether source value is ready to be pulled.
 
-<a name='M-Lidsvaldr-WorkflowComponents-Arguments-ConstSource`1-Pull-`0@-'></a>
-### Pull(value) `method` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-ConstSource`1-Pull-`0@- 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-Pull-`0@-'></a>
+### Pull(value) `method` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-Pull-`0@- 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -356,8 +356,8 @@ True if value was successfully extracted or false otherwise.
 | ---- | ---- | ----------- |
 | value | [\`0@](#T-`0@ '`0@') | Output parameter for pulled value. |
 
-<a name='T-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource`1'></a>
-## EnumerableSource\`1 [#](#T-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource`1 'Go To Here') [=](#contents 'Back To Contents')
+<a name='T-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>'></a>
+## EnumerableSource\<T> [#](#T-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T> 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Namespace
 
@@ -373,8 +373,8 @@ Input source entity that contains enumerable value.
 | ---- | ----------- |
 | T | Type of collection element. |
 
-<a name='M-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource`1-#ctor-System-Collections-Generic-IEnumerable{`0},System-Boolean-'></a>
-### #ctor(enumerable,exhaustible) `constructor` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource`1-#ctor-System-Collections-Generic-IEnumerable{`0},System-Boolean- 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-#ctor-System-Collections-Generic-IEnumerable{`0},System-Boolean-'></a>
+### #ctor(enumerable,exhaustible) `constructor` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-#ctor-System-Collections-Generic-IEnumerable{`0},System-Boolean- 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -387,57 +387,57 @@ Class constructor.
 | enumerable | [System.Collections.Generic.IEnumerable{\`0}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IEnumerable 'System.Collections.Generic.IEnumerable{`0}') | Enumerable source value. |
 | exhaustible | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | Configures whether source will be exhaustible. |
 
-<a name='F-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource`1-_enumerator'></a>
-### _enumerator `constants` [#](#F-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource`1-_enumerator 'Go To Here') [=](#contents 'Back To Contents')
+<a name='F-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-_enumerator'></a>
+### _enumerator `constants` [#](#F-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-_enumerator 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
 Source value enumerator.
 
-<a name='F-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource`1-_exhausted'></a>
-### _exhausted `constants` [#](#F-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource`1-_exhausted 'Go To Here') [=](#contents 'Back To Contents')
+<a name='F-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-_exhausted'></a>
+### _exhausted `constants` [#](#F-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-_exhausted 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
 Indicates whether source value is exhaused.
 
-<a name='F-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource`1-_exhaustible'></a>
-### _exhaustible `constants` [#](#F-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource`1-_exhaustible 'Go To Here') [=](#contents 'Back To Contents')
+<a name='F-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-_exhaustible'></a>
+### _exhaustible `constants` [#](#F-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-_exhaustible 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
 Indicates whether source will be exhaustible.
 
-<a name='F-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource`1-_hasNext'></a>
-### _hasNext `constants` [#](#F-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource`1-_hasNext 'Go To Here') [=](#contents 'Back To Contents')
+<a name='F-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-_hasNext'></a>
+### _hasNext `constants` [#](#F-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-_hasNext 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
 Indicates whether source value enumerator has next value.
 
-<a name='P-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource`1-Exhaustible'></a>
-### Exhaustible `property` [#](#P-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource`1-Exhaustible 'Go To Here') [=](#contents 'Back To Contents')
+<a name='P-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-Exhaustible'></a>
+### Exhaustible `property` [#](#P-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-Exhaustible 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
 Configures whether source will be exhaustible.
 
-<a name='P-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource`1-IsExhausted'></a>
-### IsExhausted `property` [#](#P-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource`1-IsExhausted 'Go To Here') [=](#contents 'Back To Contents')
+<a name='P-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-IsExhausted'></a>
+### IsExhausted `property` [#](#P-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-IsExhausted 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
 Indicates whether source value is exhaused.
 
-<a name='P-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource`1-IsValueReady'></a>
-### IsValueReady `property` [#](#P-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource`1-IsValueReady 'Go To Here') [=](#contents 'Back To Contents')
+<a name='P-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-IsValueReady'></a>
+### IsValueReady `property` [#](#P-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-IsValueReady 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
 Indicates whether source value is ready to be pulled.
 
-<a name='M-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource`1-Pull-`0@-'></a>
-### Pull(value) `method` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource`1-Pull-`0@- 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-Pull-`0@-'></a>
+### Pull(value) `method` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-Pull-`0@- 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -556,8 +556,8 @@ True if value was successfully extracted or false otherwise.
 | ---- | ---- | ----------- |
 | value | [System.Object@](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object@ 'System.Object@') | Output parameter for pulled value. |
 
-<a name='T-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray`1'></a>
-## NodeArgumentArray\`1 [#](#T-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray`1 'Go To Here') [=](#contents 'Back To Contents')
+<a name='T-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>'></a>
+## NodeArgumentArray\<T> [#](#T-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T> 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Namespace
 
@@ -573,8 +573,8 @@ Class for encapsulation of node argument array.
 | ---- | ----------- |
 | T | Type of collection element. |
 
-<a name='M-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray`1-#ctor-`0[]-'></a>
-### #ctor(array) `constructor` [#](#M-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray`1-#ctor-`0[]- 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>-#ctor-`0[]-'></a>
+### #ctor(array) `constructor` [#](#M-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>-#ctor-`0[]- 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -586,15 +586,15 @@ Class constructor.
 | ---- | ---- | ----------- |
 | array | [\`0[]](#T-`0[] '`0[]') | Array of node arguments. |
 
-<a name='F-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray`1-_array'></a>
-### _array `constants` [#](#F-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray`1-_array 'Go To Here') [=](#contents 'Back To Contents')
+<a name='F-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>-_array'></a>
+### _array `constants` [#](#F-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>-_array 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
 Array of node arguments.
 
-<a name='P-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray`1-Item-System-Int32-'></a>
-### Item `property` [#](#P-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray`1-Item-System-Int32- 'Go To Here') [=](#contents 'Back To Contents')
+<a name='P-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>-Item-System-Int32-'></a>
+### Item `property` [#](#P-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>-Item-System-Int32- 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -610,15 +610,15 @@ Indexer overloading.
 | ---- | ---- | ----------- |
 | index | [System.Int32](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int32 'System.Int32') | Array element index. |
 
-<a name='P-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray`1-Length'></a>
-### Length `property` [#](#P-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray`1-Length 'Go To Here') [=](#contents 'Back To Contents')
+<a name='P-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>-Length'></a>
+### Length `property` [#](#P-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>-Length 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
 Length of node arguments array.
 
-<a name='M-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray`1-GetEnumerator'></a>
-### GetEnumerator() `method` [#](#M-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray`1-GetEnumerator 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>-GetEnumerator'></a>
+### GetEnumerator() `method` [#](#M-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>-GetEnumerator 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -632,8 +632,8 @@ Typed enumerator of node argument array.
 
 This method has no parameters.
 
-<a name='M-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray`1-System#Collections#IEnumerable#GetEnumerator'></a>
-### System#Collections#IEnumerable#GetEnumerator() `method` [#](#M-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray`1-System#Collections#IEnumerable#GetEnumerator 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>-System#Collections#IEnumerable#GetEnumerator'></a>
+### System#Collections#IEnumerable#GetEnumerator() `method` [#](#M-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>-System#Collections#IEnumerable#GetEnumerator 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -848,8 +848,8 @@ Links NodeInput and NodeOutput entities by adding output source from specified o
 | input | [Lidsvaldr.WorkflowComponents.Arguments.NodeInput](#T-Lidsvaldr-WorkflowComponents-Arguments-NodeInput 'Lidsvaldr.WorkflowComponents.Arguments.NodeInput') | Node input entity. |
 | output | [Lidsvaldr.WorkflowComponents.Arguments.NodeOutput](#T-Lidsvaldr-WorkflowComponents-Arguments-NodeOutput 'Lidsvaldr.WorkflowComponents.Arguments.NodeOutput') | Node output entity. |
 
-<a name='M-Lidsvaldr-WorkflowComponents-Arguments-NodeExtensions-Add``1-Lidsvaldr-WorkflowComponents-Arguments-NodeInput,``0,System-Boolean-'></a>
-### Add\`\`1(input,constant,exhaustible) `method` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-NodeExtensions-Add``1-Lidsvaldr-WorkflowComponents-Arguments-NodeInput,``0,System-Boolean- 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-Lidsvaldr-WorkflowComponents-Arguments-NodeExtensions-Add`<T>-Lidsvaldr-WorkflowComponents-Arguments-NodeInput,``0,System-Boolean-'></a>
+### Add\`\<T>(input,constant,exhaustible) `method` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-NodeExtensions-Add`<T>-Lidsvaldr-WorkflowComponents-Arguments-NodeInput,``0,System-Boolean- 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -869,8 +869,8 @@ Adds new constant input source to list of input sources for specified input enti
 | ---- | ----------- |
 | T | Type of constant value. |
 
-<a name='M-Lidsvaldr-WorkflowComponents-Arguments-NodeExtensions-Add``1-Lidsvaldr-WorkflowComponents-Arguments-NodeInput,System-Collections-Generic-IEnumerable{``0},System-Boolean-'></a>
-### Add\`\`1(input,collection,exhaustible) `method` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-NodeExtensions-Add``1-Lidsvaldr-WorkflowComponents-Arguments-NodeInput,System-Collections-Generic-IEnumerable{``0},System-Boolean- 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-Lidsvaldr-WorkflowComponents-Arguments-NodeExtensions-Add`<T>-Lidsvaldr-WorkflowComponents-Arguments-NodeInput,System-Collections-Generic-IEnumerable{``0},System-Boolean-'></a>
+### Add\`\<T>(input,collection,exhaustible) `method` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-NodeExtensions-Add`<T>-Lidsvaldr-WorkflowComponents-Arguments-NodeInput,System-Collections-Generic-IEnumerable{``0},System-Boolean- 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -890,8 +890,8 @@ Adds new enumerable input source to list of input sources for specified input en
 | ---- | ----------- |
 | T | Type of collection element. |
 
-<a name='M-Lidsvaldr-WorkflowComponents-Arguments-NodeExtensions-Terminate``1-Lidsvaldr-WorkflowComponents-Arguments-NodeOutput-'></a>
-### Terminate\`\`1(output) `method` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-NodeExtensions-Terminate``1-Lidsvaldr-WorkflowComponents-Arguments-NodeOutput- 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-Lidsvaldr-WorkflowComponents-Arguments-NodeExtensions-Terminate`<T>-Lidsvaldr-WorkflowComponents-Arguments-NodeOutput-'></a>
+### Terminate\`\<T>(output) `method` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-NodeExtensions-Terminate`<T>-Lidsvaldr-WorkflowComponents-Arguments-NodeOutput- 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -1248,8 +1248,8 @@ True if value was successfully pushed or false otherwise.
 | ---- | ---- | ----------- |
 | value | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | Value to push. |
 
-<a name='T-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue`1'></a>
-## NotifyingQueue\`1 [#](#T-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue`1 'Go To Here') [=](#contents 'Back To Contents')
+<a name='T-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>'></a>
+## NotifyingQueue\<T> [#](#T-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T> 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Namespace
 
@@ -1265,8 +1265,8 @@ Represents queue with fixed max size and ability to notify of state changing.
 | ---- | ----------- |
 | T | Type of queue element. |
 
-<a name='M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue`1-#ctor-System-Int32-'></a>
-### #ctor(maxSize) `constructor` [#](#M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue`1-#ctor-System-Int32- 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-#ctor-System-Int32-'></a>
+### #ctor(maxSize) `constructor` [#](#M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-#ctor-System-Int32- 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -1278,50 +1278,50 @@ Class constructor. Sets necessary fields and initialize queue.
 | ---- | ---- | ----------- |
 | maxSize | [System.Int32](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int32 'System.Int32') | Max queue size. |
 
-<a name='F-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue`1-_lockGuard'></a>
-### _lockGuard `constants` [#](#F-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue`1-_lockGuard 'Go To Here') [=](#contents 'Back To Contents')
+<a name='F-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-_lockGuard'></a>
+### _lockGuard `constants` [#](#F-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-_lockGuard 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
 Mutex.
 
-<a name='F-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue`1-_queue'></a>
-### _queue `constants` [#](#F-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue`1-_queue 'Go To Here') [=](#contents 'Back To Contents')
+<a name='F-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-_queue'></a>
+### _queue `constants` [#](#F-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-_queue 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
 Queue of elements.
 
-<a name='F-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue`1-_queueLocked'></a>
-### _queueLocked `constants` [#](#F-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue`1-_queueLocked 'Go To Here') [=](#contents 'Back To Contents')
+<a name='F-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-_queueLocked'></a>
+### _queueLocked `constants` [#](#F-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-_queueLocked 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
 Used to specify when the queue reaches its maximum size and is blocked.
 
-<a name='F-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue`1-_size'></a>
-### _size `constants` [#](#F-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue`1-_size 'Go To Here') [=](#contents 'Back To Contents')
+<a name='F-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-_size'></a>
+### _size `constants` [#](#F-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-_size 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
 Max queue size.
 
-<a name='P-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue`1-IsLocked'></a>
-### IsLocked `property` [#](#P-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue`1-IsLocked 'Go To Here') [=](#contents 'Back To Contents')
+<a name='P-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-IsLocked'></a>
+### IsLocked `property` [#](#P-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-IsLocked 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
 Indicates whether queue is locked on not.
 
-<a name='P-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue`1-MaxSize'></a>
-### MaxSize `property` [#](#P-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue`1-MaxSize 'Go To Here') [=](#contents 'Back To Contents')
+<a name='P-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-MaxSize'></a>
+### MaxSize `property` [#](#P-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-MaxSize 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
 Max queue size. Allows to configure max size.
 
-<a name='M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue`1-Empty'></a>
-### Empty() `method` [#](#M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue`1-Empty 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-Empty'></a>
+### Empty() `method` [#](#M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-Empty 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -1335,8 +1335,8 @@ True if queue is empty or false otherwise.
 
 This method has no parameters.
 
-<a name='M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue`1-TryDequeue-`0@-'></a>
-### TryDequeue(value) `method` [#](#M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue`1-TryDequeue-`0@- 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-TryDequeue-`0@-'></a>
+### TryDequeue(value) `method` [#](#M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-TryDequeue-`0@- 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -1352,8 +1352,8 @@ True if value was successfully dequeued or false otherwise.
 | ---- | ---- | ----------- |
 | value | [\`0@](#T-`0@ '`0@') | Output parameter for dequeued value. |
 
-<a name='M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue`1-TryEnqueue-`0-'></a>
-### TryEnqueue(value) `method` [#](#M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue`1-TryEnqueue-`0- 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-TryEnqueue-`0-'></a>
+### TryEnqueue(value) `method` [#](#M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-TryEnqueue-`0- 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -1468,8 +1468,8 @@ Event handler method for ValueEnqueued event fired by inner queue.
 
 This method has no parameters.
 
-<a name='T-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1'></a>
-## OutputTerminator\`1 [#](#T-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1 'Go To Here') [=](#contents 'Back To Contents')
+<a name='T-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>'></a>
+## OutputTerminator\<T> [#](#T-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T> 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Namespace
 
@@ -1485,29 +1485,29 @@ Entity for extraction output value from node. All operations of the terminator a
 | ---- | ----------- |
 | T | Output value type. |
 
-<a name='F-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-_lockGuard'></a>
-### _lockGuard `constants` [#](#F-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-_lockGuard 'Go To Here') [=](#contents 'Back To Contents')
+<a name='F-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-_lockGuard'></a>
+### _lockGuard `constants` [#](#F-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-_lockGuard 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
 Mutex.
 
-<a name='F-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-_results'></a>
-### _results `constants` [#](#F-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-_results 'Go To Here') [=](#contents 'Back To Contents')
+<a name='F-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-_results'></a>
+### _results `constants` [#](#F-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-_results 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
 Collection of extracted results.
 
-<a name='F-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-_sources'></a>
-### _sources `constants` [#](#F-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-_sources 'Go To Here') [=](#contents 'Back To Contents')
+<a name='F-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-_sources'></a>
+### _sources `constants` [#](#F-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-_sources 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
 Value sources.
 
-<a name='M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-Add-Lidsvaldr-WorkflowComponents-Arguments-NodeOutput-'></a>
-### Add(output) `method` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-Add-Lidsvaldr-WorkflowComponents-Arguments-NodeOutput- 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-Add-Lidsvaldr-WorkflowComponents-Arguments-NodeOutput-'></a>
+### Add(output) `method` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-Add-Lidsvaldr-WorkflowComponents-Arguments-NodeOutput- 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -1519,8 +1519,8 @@ Connects specified node output to current terminator.
 | ---- | ---- | ----------- |
 | output | [Lidsvaldr.WorkflowComponents.Arguments.NodeOutput](#T-Lidsvaldr-WorkflowComponents-Arguments-NodeOutput 'Lidsvaldr.WorkflowComponents.Arguments.NodeOutput') | Output entity of node. |
 
-<a name='M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-DecrementCounters'></a>
-### DecrementCounters() `method` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-DecrementCounters 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-DecrementCounters'></a>
+### DecrementCounters() `method` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-DecrementCounters 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -1530,12 +1530,12 @@ Decrements registered all wait counters
 
 This method has no parameters.
 
-<a name='M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-Exceptions'></a>
-### Exceptions() `method` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-Exceptions 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-Exceptions'></a>
+### Exceptions() `method` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-Exceptions 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
-Gets [IEnumerable\`1](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IEnumerable`1 'System.Collections.Generic.IEnumerable`1') with exceptions, occuring during the execution of output's node. Note: terminator methods will be locked until the enumeration ends.
+Gets [IEnumerable\<T>](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IEnumerable<T> 'System.Collections.Generic.IEnumerable<T>') with exceptions, occuring during the execution of output's node. Note: terminator methods will be locked until the enumeration ends.
 
 ##### Returns
 
@@ -1545,8 +1545,8 @@ Collection of termitaror results.
 
 This method has no parameters.
 
-<a name='M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-GenericWaitForResults-System-Int32,System-Action{System-Func{System-Int32}}-'></a>
-### GenericWaitForResults(resultsCount,waitFunction) `method` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-GenericWaitForResults-System-Int32,System-Action{System-Func{System-Int32}}- 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-GenericWaitForResults-System-Int32,System-Action{System-Func{System-Int32}}-'></a>
+### GenericWaitForResults(resultsCount,waitFunction) `method` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-GenericWaitForResults-System-Int32,System-Action{System-Func{System-Int32}}- 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -1559,8 +1559,8 @@ Waits until specified amount of outputs or exceptions is collected. Uses specifi
 | resultsCount | [System.Int32](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int32 'System.Int32') | Amount of produced results to be waited |
 | waitFunction | [System.Action{System.Func{System.Int32}}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action 'System.Action{System.Func{System.Int32}}') | Function which determines how wait will be performed |
 
-<a name='M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-RegisterException-System-Exception-'></a>
-### RegisterException(e) `method` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-RegisterException-System-Exception- 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-RegisterException-System-Exception-'></a>
+### RegisterException(e) `method` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-RegisterException-System-Exception- 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -1572,12 +1572,12 @@ Adds an exception to error list.
 | ---- | ---- | ----------- |
 | e | [System.Exception](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Exception 'System.Exception') | Exception to be added |
 
-<a name='M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-Results'></a>
-### Results() `method` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-Results 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-Results'></a>
+### Results() `method` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-Results 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
-Gets [IEnumerable\`1](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IEnumerable`1 'System.Collections.Generic.IEnumerable`1') with collected results. Note: terminator methods will be locked until the enumeration ends.
+Gets [IEnumerable\<T>](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IEnumerable<T> 'System.Collections.Generic.IEnumerable<T>') with collected results. Note: terminator methods will be locked until the enumeration ends.
 
 ##### Returns
 
@@ -1587,8 +1587,8 @@ Collection of termitaror results.
 
 This method has no parameters.
 
-<a name='M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-TryTakeValue-Lidsvaldr-WorkflowComponents-IValueSource-'></a>
-### TryTakeValue(source) `method` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-TryTakeValue-Lidsvaldr-WorkflowComponents-IValueSource- 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-TryTakeValue-Lidsvaldr-WorkflowComponents-IValueSource-'></a>
+### TryTakeValue(source) `method` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-TryTakeValue-Lidsvaldr-WorkflowComponents-IValueSource- 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -1600,8 +1600,8 @@ Gets all available values from source and push them to results.
 | ---- | ---- | ----------- |
 | source | [Lidsvaldr.WorkflowComponents.IValueSource](#T-Lidsvaldr-WorkflowComponents-IValueSource 'Lidsvaldr.WorkflowComponents.IValueSource') | Node output source. |
 
-<a name='M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-WaitForResults-System-Int32-'></a>
-### WaitForResults(resultsCount) `method` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-WaitForResults-System-Int32- 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-WaitForResults-System-Int32-'></a>
+### WaitForResults(resultsCount) `method` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-WaitForResults-System-Int32- 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -1613,8 +1613,8 @@ Waits until specified amount of outputs or exceptions is collected.
 | ---- | ---- | ----------- |
 | resultsCount | [System.Int32](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int32 'System.Int32') | Amount of produced results to be waited |
 
-<a name='M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-WaitForResults-System-Int32,System-TimeSpan-'></a>
-### WaitForResults(resultsCount,timeout) `method` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-WaitForResults-System-Int32,System-TimeSpan- 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-WaitForResults-System-Int32,System-TimeSpan-'></a>
+### WaitForResults(resultsCount,timeout) `method` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-WaitForResults-System-Int32,System-TimeSpan- 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -1627,8 +1627,8 @@ Waits until specified amount of outputs/exceptions is collected. If specified ti
 | resultsCount | [System.Int32](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int32 'System.Int32') | Amount of produced results to be waited. |
 | timeout | [System.TimeSpan](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.TimeSpan 'System.TimeSpan') | A TimeSpan representing the amount of time to wait before the return. |
 
-<a name='M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-WaitForResults-System-Int32,System-Int32-'></a>
-### WaitForResults(resultsCount,millisecondsTimeout) `method` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator`1-WaitForResults-System-Int32,System-Int32- 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-WaitForResults-System-Int32,System-Int32-'></a>
+### WaitForResults(resultsCount,millisecondsTimeout) `method` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-OutputTerminator<T>-WaitForResults-System-Int32,System-Int32- 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
