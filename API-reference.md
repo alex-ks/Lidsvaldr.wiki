@@ -6,7 +6,7 @@
   - [IsExhausted](#P-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource<T>-IsExhausted 'Lidsvaldr.WorkflowComponents.Abstracts.AbstractValueSource<T>.IsExhausted')
   - [IsValueReady](#P-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource<T>-IsValueReady 'Lidsvaldr.WorkflowComponents.Abstracts.AbstractValueSource<T>.IsValueReady')
   - [Lidsvaldr.WorkflowComponents.IValueSource.ValueType](#P-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource<T>-Lidsvaldr.WorkflowComponents.IValueSource.ValueType 'Lidsvaldr.WorkflowComponents.Abstracts.AbstractValueSource<T>.Lidsvaldr.WorkflowComponents.IValueSource.ValueType')
-  - [Pull(value)](#M-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource<T>-Pull-`0@- 'Lidsvaldr.WorkflowComponents.Abstracts.AbstractValueSource<T>.Pull(`0@)')
+  - [Pull(value)](#M-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource<T>-Pull-T@- 'Lidsvaldr.WorkflowComponents.Abstracts.AbstractValueSource<T>.Pull(T@)')
 - [ComponentsResources](#T-Lidsvaldr-WorkflowComponents-ComponentsResources 'Lidsvaldr.WorkflowComponents.ComponentsResources')
   - [Culture](#P-Lidsvaldr-WorkflowComponents-ComponentsResources-Culture 'Lidsvaldr.WorkflowComponents.ComponentsResources.Culture')
   - [ExecutionException](#P-Lidsvaldr-WorkflowComponents-ComponentsResources-ExecutionException 'Lidsvaldr.WorkflowComponents.ComponentsResources.ExecutionException')
@@ -15,16 +15,16 @@
   - [ResourceManager](#P-Lidsvaldr-WorkflowComponents-ComponentsResources-ResourceManager 'Lidsvaldr.WorkflowComponents.ComponentsResources.ResourceManager')
   - [ThreadLimitMustBePositive](#P-Lidsvaldr-WorkflowComponents-ComponentsResources-ThreadLimitMustBePositive 'Lidsvaldr.WorkflowComponents.ComponentsResources.ThreadLimitMustBePositive')
 - [ConstSource\<T>](#T-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T> 'Lidsvaldr.WorkflowComponents.Arguments.ConstSource<T>')
-  - [#ctor(value,exhaustible)](#M-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-#ctor-`0,System-Boolean- 'Lidsvaldr.WorkflowComponents.Arguments.ConstSource<T>.#ctor(`0,System.Boolean)')
+  - [#ctor(value,exhaustible)](#M-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-#ctor-T,System-Boolean- 'Lidsvaldr.WorkflowComponents.Arguments.ConstSource<T>.#ctor(T,System.Boolean)')
   - [_exhausted](#F-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-_exhausted 'Lidsvaldr.WorkflowComponents.Arguments.ConstSource<T>._exhausted')
   - [_exhaustible](#F-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-_exhaustible 'Lidsvaldr.WorkflowComponents.Arguments.ConstSource<T>._exhaustible')
   - [_value](#F-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-_value 'Lidsvaldr.WorkflowComponents.Arguments.ConstSource<T>._value')
   - [Exhaustible](#P-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-Exhaustible 'Lidsvaldr.WorkflowComponents.Arguments.ConstSource<T>.Exhaustible')
   - [IsExhausted](#P-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-IsExhausted 'Lidsvaldr.WorkflowComponents.Arguments.ConstSource<T>.IsExhausted')
   - [IsValueReady](#P-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-IsValueReady 'Lidsvaldr.WorkflowComponents.Arguments.ConstSource<T>.IsValueReady')
-  - [Pull(value)](#M-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-Pull-`0@- 'Lidsvaldr.WorkflowComponents.Arguments.ConstSource<T>.Pull(`0@)')
+  - [Pull(value)](#M-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-Pull-T@- 'Lidsvaldr.WorkflowComponents.Arguments.ConstSource<T>.Pull(T@)')
 - [EnumerableSource\<T>](#T-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T> 'Lidsvaldr.WorkflowComponents.Arguments.EnumerableSource<T>')
-  - [#ctor(enumerable,exhaustible)](#M-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-#ctor-System-Collections-Generic-IEnumerable{`0},System-Boolean- 'Lidsvaldr.WorkflowComponents.Arguments.EnumerableSource<T>.#ctor(System.Collections.Generic.IEnumerable{`0},System.Boolean)')
+  - [#ctor(enumerable,exhaustible)](#M-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-#ctor-System-Collections-Generic-IEnumerable{T},System-Boolean- 'Lidsvaldr.WorkflowComponents.Arguments.EnumerableSource<T>.#ctor(System.Collections.Generic.IEnumerable{T},System.Boolean)')
   - [_enumerator](#F-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-_enumerator 'Lidsvaldr.WorkflowComponents.Arguments.EnumerableSource<T>._enumerator')
   - [_exhausted](#F-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-_exhausted 'Lidsvaldr.WorkflowComponents.Arguments.EnumerableSource<T>._exhausted')
   - [_exhaustible](#F-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-_exhaustible 'Lidsvaldr.WorkflowComponents.Arguments.EnumerableSource<T>._exhaustible')
@@ -32,7 +32,7 @@
   - [Exhaustible](#P-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-Exhaustible 'Lidsvaldr.WorkflowComponents.Arguments.EnumerableSource<T>.Exhaustible')
   - [IsExhausted](#P-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-IsExhausted 'Lidsvaldr.WorkflowComponents.Arguments.EnumerableSource<T>.IsExhausted')
   - [IsValueReady](#P-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-IsValueReady 'Lidsvaldr.WorkflowComponents.Arguments.EnumerableSource<T>.IsValueReady')
-  - [Pull(value)](#M-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-Pull-`0@- 'Lidsvaldr.WorkflowComponents.Arguments.EnumerableSource<T>.Pull(`0@)')
+  - [Pull(value)](#M-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-Pull-T@- 'Lidsvaldr.WorkflowComponents.Arguments.EnumerableSource<T>.Pull(T@)')
 - [ExecutionException](#T-Lidsvaldr-WorkflowComponents-Utility-ExecutionException 'Lidsvaldr.WorkflowComponents.Utility.ExecutionException')
   - [#ctor(source,args,inner)](#M-Lidsvaldr-WorkflowComponents-Utility-ExecutionException-#ctor-System-String,System-Object[],System-Exception- 'Lidsvaldr.WorkflowComponents.Utility.ExecutionException.#ctor(System.String,System.Object[],System.Exception)')
   - [_args](#F-Lidsvaldr-WorkflowComponents-Utility-ExecutionException-_args 'Lidsvaldr.WorkflowComponents.Utility.ExecutionException._args')
@@ -45,7 +45,7 @@
   - [ValueType](#P-Lidsvaldr-WorkflowComponents-IValueSource-ValueType 'Lidsvaldr.WorkflowComponents.IValueSource.ValueType')
   - [Pull(value)](#M-Lidsvaldr-WorkflowComponents-IValueSource-Pull-System-Object@- 'Lidsvaldr.WorkflowComponents.IValueSource.Pull(System.Object@)')
 - [NodeArgumentArray\<T>](#T-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T> 'Lidsvaldr.WorkflowComponents.Utility.NodeArgumentArray<T>')
-  - [#ctor(array)](#M-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>-#ctor-`0[]- 'Lidsvaldr.WorkflowComponents.Utility.NodeArgumentArray<T>.#ctor(`0[])')
+  - [#ctor(array)](#M-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>-#ctor-T[]- 'Lidsvaldr.WorkflowComponents.Utility.NodeArgumentArray<T>.#ctor(T[])')
   - [_array](#F-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>-_array 'Lidsvaldr.WorkflowComponents.Utility.NodeArgumentArray<T>._array')
   - [Item](#P-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>-Item-System-Int32- 'Lidsvaldr.WorkflowComponents.Utility.NodeArgumentArray<T>.Item(System.Int32)')
   - [Length](#P-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>-Length 'Lidsvaldr.WorkflowComponents.Utility.NodeArgumentArray<T>.Length')
@@ -72,8 +72,8 @@
   - [TryExecute()](#M-Lidsvaldr-WorkflowComponents-Executer-NodeExecuter-TryExecute 'Lidsvaldr.WorkflowComponents.Executer.NodeExecuter.TryExecute')
 - [NodeExtensions](#T-Lidsvaldr-WorkflowComponents-Arguments-NodeExtensions 'Lidsvaldr.WorkflowComponents.Arguments.NodeExtensions')
   - [Add(input,output)](#M-Lidsvaldr-WorkflowComponents-Arguments-NodeExtensions-Add-Lidsvaldr-WorkflowComponents-Arguments-NodeInput,Lidsvaldr-WorkflowComponents-Arguments-NodeOutput- 'Lidsvaldr.WorkflowComponents.Arguments.NodeExtensions.Add(Lidsvaldr.WorkflowComponents.Arguments.NodeInput,Lidsvaldr.WorkflowComponents.Arguments.NodeOutput)')
-  - [Add\`\<T>(input,constant,exhaustible)](#M-Lidsvaldr-WorkflowComponents-Arguments-NodeExtensions-Add`<T>-Lidsvaldr-WorkflowComponents-Arguments-NodeInput,``0,System-Boolean- 'Lidsvaldr.WorkflowComponents.Arguments.NodeExtensions.Add`<T>(Lidsvaldr.WorkflowComponents.Arguments.NodeInput,``0,System.Boolean)')
-  - [Add\`\<T>(input,collection,exhaustible)](#M-Lidsvaldr-WorkflowComponents-Arguments-NodeExtensions-Add`<T>-Lidsvaldr-WorkflowComponents-Arguments-NodeInput,System-Collections-Generic-IEnumerable{``0},System-Boolean- 'Lidsvaldr.WorkflowComponents.Arguments.NodeExtensions.Add`<T>(Lidsvaldr.WorkflowComponents.Arguments.NodeInput,System.Collections.Generic.IEnumerable{``0},System.Boolean)')
+  - [Add\`\<T>(input,constant,exhaustible)](#M-Lidsvaldr-WorkflowComponents-Arguments-NodeExtensions-Add`<T>-Lidsvaldr-WorkflowComponents-Arguments-NodeInput,`T,System-Boolean- 'Lidsvaldr.WorkflowComponents.Arguments.NodeExtensions.Add`<T>(Lidsvaldr.WorkflowComponents.Arguments.NodeInput,`T,System.Boolean)')
+  - [Add\`\<T>(input,collection,exhaustible)](#M-Lidsvaldr-WorkflowComponents-Arguments-NodeExtensions-Add`<T>-Lidsvaldr-WorkflowComponents-Arguments-NodeInput,System-Collections-Generic-IEnumerable{`T},System-Boolean- 'Lidsvaldr.WorkflowComponents.Arguments.NodeExtensions.Add`<T>(Lidsvaldr.WorkflowComponents.Arguments.NodeInput,System.Collections.Generic.IEnumerable{`T},System.Boolean)')
   - [Terminate\`\<T>(output)](#M-Lidsvaldr-WorkflowComponents-Arguments-NodeExtensions-Terminate`<T>-Lidsvaldr-WorkflowComponents-Arguments-NodeOutput- 'Lidsvaldr.WorkflowComponents.Arguments.NodeExtensions.Terminate`<T>(Lidsvaldr.WorkflowComponents.Arguments.NodeOutput)')
   - [ToNode(d,threadLimit,name)](#M-Lidsvaldr-WorkflowComponents-Arguments-NodeExtensions-ToNode-System-Delegate,System-Int32,System-String- 'Lidsvaldr.WorkflowComponents.Arguments.NodeExtensions.ToNode(System.Delegate,System.Int32,System.String)')
 - [NodeInput](#T-Lidsvaldr-WorkflowComponents-Arguments-NodeInput 'Lidsvaldr.WorkflowComponents.Arguments.NodeInput')
@@ -119,8 +119,8 @@
   - [IsLocked](#P-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-IsLocked 'Lidsvaldr.WorkflowComponents.Utility.NotifyingQueue<T>.IsLocked')
   - [MaxSize](#P-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-MaxSize 'Lidsvaldr.WorkflowComponents.Utility.NotifyingQueue<T>.MaxSize')
   - [Empty()](#M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-Empty 'Lidsvaldr.WorkflowComponents.Utility.NotifyingQueue<T>.Empty')
-  - [TryDequeue(value)](#M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-TryDequeue-`0@- 'Lidsvaldr.WorkflowComponents.Utility.NotifyingQueue<T>.TryDequeue(`0@)')
-  - [TryEnqueue(value)](#M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-TryEnqueue-`0- 'Lidsvaldr.WorkflowComponents.Utility.NotifyingQueue<T>.TryEnqueue(`0)')
+  - [TryDequeue(value)](#M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-TryDequeue-T@- 'Lidsvaldr.WorkflowComponents.Utility.NotifyingQueue<T>.TryDequeue(T@)')
+  - [TryEnqueue(value)](#M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-TryEnqueue-T- 'Lidsvaldr.WorkflowComponents.Utility.NotifyingQueue<T>.TryEnqueue(T)')
 - [OutputSource](#T-Lidsvaldr-WorkflowComponents-Arguments-OutputSource 'Lidsvaldr.WorkflowComponents.Arguments.OutputSource')
   - [_queue](#F-Lidsvaldr-WorkflowComponents-Arguments-OutputSource-_queue 'Lidsvaldr.WorkflowComponents.Arguments.OutputSource._queue')
   - [_valueType](#F-Lidsvaldr-WorkflowComponents-Arguments-OutputSource-_valueType 'Lidsvaldr.WorkflowComponents.Arguments.OutputSource._valueType')
@@ -196,8 +196,8 @@ Indicates whether source value is ready to be pulled.
 
 Type of source value.
 
-<a name='M-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource<T>-Pull-`0@-'></a>
-### Pull(value) `method` [#](#M-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource<T>-Pull-`0@- 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource<T>-Pull-T@-'></a>
+### Pull(value) `method` [#](#M-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource<T>-Pull-T@- 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -211,7 +211,7 @@ True if value was successfully extracted or false otherwise.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| value | [\`0@](#T-`0@ '`0@') | Output parameter for pulled value. |
+| value | [T@](#T-T@ 'T@') | Output parameter for pulled value. |
 
 <a name='T-Lidsvaldr-WorkflowComponents-ComponentsResources'></a>
 ## ComponentsResources [#](#T-Lidsvaldr-WorkflowComponents-ComponentsResources 'Go To Here') [=](#contents 'Back To Contents')
@@ -283,8 +283,8 @@ Input source entity that contains constant value.
 | ---- | ----------- |
 | T | Type of value. |
 
-<a name='M-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-#ctor-`0,System-Boolean-'></a>
-### #ctor(value,exhaustible) `constructor` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-#ctor-`0,System-Boolean- 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-#ctor-T,System-Boolean-'></a>
+### #ctor(value,exhaustible) `constructor` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-#ctor-T,System-Boolean- 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -294,7 +294,7 @@ Class constructor.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| value | [\`0](#T-`0 '`0') | Source value. |
+| value | [T](#T-T 'T') | Source value. |
 | exhaustible | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | Configures whether source will be exhaustible. |
 
 <a name='F-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-_exhausted'></a>
@@ -339,8 +339,8 @@ Indicates whether source value is exhaused.
 
 Indicates whether source value is ready to be pulled.
 
-<a name='M-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-Pull-`0@-'></a>
-### Pull(value) `method` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-Pull-`0@- 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-Pull-T@-'></a>
+### Pull(value) `method` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-ConstSource<T>-Pull-T@- 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -354,7 +354,7 @@ True if value was successfully extracted or false otherwise.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| value | [\`0@](#T-`0@ '`0@') | Output parameter for pulled value. |
+| value | [T@](#T-T@ 'T@') | Output parameter for pulled value. |
 
 <a name='T-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>'></a>
 ## EnumerableSource\<T> [#](#T-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T> 'Go To Here') [=](#contents 'Back To Contents')
@@ -373,8 +373,8 @@ Input source entity that contains enumerable value.
 | ---- | ----------- |
 | T | Type of collection element. |
 
-<a name='M-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-#ctor-System-Collections-Generic-IEnumerable{`0},System-Boolean-'></a>
-### #ctor(enumerable,exhaustible) `constructor` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-#ctor-System-Collections-Generic-IEnumerable{`0},System-Boolean- 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-#ctor-System-Collections-Generic-IEnumerable{T},System-Boolean-'></a>
+### #ctor(enumerable,exhaustible) `constructor` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-#ctor-System-Collections-Generic-IEnumerable{T},System-Boolean- 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -384,7 +384,7 @@ Class constructor.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| enumerable | [System.Collections.Generic.IEnumerable{\`0}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IEnumerable 'System.Collections.Generic.IEnumerable{`0}') | Enumerable source value. |
+| enumerable | [System.Collections.Generic.IEnumerable{T}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IEnumerable 'System.Collections.Generic.IEnumerable{T}') | Enumerable source value. |
 | exhaustible | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | Configures whether source will be exhaustible. |
 
 <a name='F-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-_enumerator'></a>
@@ -436,8 +436,8 @@ Indicates whether source value is exhaused.
 
 Indicates whether source value is ready to be pulled.
 
-<a name='M-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-Pull-`0@-'></a>
-### Pull(value) `method` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-Pull-`0@- 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-Pull-T@-'></a>
+### Pull(value) `method` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>-Pull-T@- 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -451,7 +451,7 @@ True if value was successfully extracted or false otherwise.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| value | [\`0@](#T-`0@ '`0@') | Output parameter for pulled value. |
+| value | [T@](#T-T@ 'T@') | Output parameter for pulled value. |
 
 <a name='T-Lidsvaldr-WorkflowComponents-Utility-ExecutionException'></a>
 ## ExecutionException [#](#T-Lidsvaldr-WorkflowComponents-Utility-ExecutionException 'Go To Here') [=](#contents 'Back To Contents')
@@ -573,8 +573,8 @@ Class for encapsulation of node argument array.
 | ---- | ----------- |
 | T | Type of collection element. |
 
-<a name='M-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>-#ctor-`0[]-'></a>
-### #ctor(array) `constructor` [#](#M-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>-#ctor-`0[]- 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>-#ctor-T[]-'></a>
+### #ctor(array) `constructor` [#](#M-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>-#ctor-T[]- 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -584,7 +584,7 @@ Class constructor.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| array | [\`0[]](#T-`0[] '`0[]') | Array of node arguments. |
+| array | [T[]](#T-T[] 'T[]') | Array of node arguments. |
 
 <a name='F-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>-_array'></a>
 ### _array `constants` [#](#F-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>-_array 'Go To Here') [=](#contents 'Back To Contents')
@@ -848,8 +848,8 @@ Links NodeInput and NodeOutput entities by adding output source from specified o
 | input | [Lidsvaldr.WorkflowComponents.Arguments.NodeInput](#T-Lidsvaldr-WorkflowComponents-Arguments-NodeInput 'Lidsvaldr.WorkflowComponents.Arguments.NodeInput') | Node input entity. |
 | output | [Lidsvaldr.WorkflowComponents.Arguments.NodeOutput](#T-Lidsvaldr-WorkflowComponents-Arguments-NodeOutput 'Lidsvaldr.WorkflowComponents.Arguments.NodeOutput') | Node output entity. |
 
-<a name='M-Lidsvaldr-WorkflowComponents-Arguments-NodeExtensions-Add`<T>-Lidsvaldr-WorkflowComponents-Arguments-NodeInput,``0,System-Boolean-'></a>
-### Add\`\<T>(input,constant,exhaustible) `method` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-NodeExtensions-Add`<T>-Lidsvaldr-WorkflowComponents-Arguments-NodeInput,``0,System-Boolean- 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-Lidsvaldr-WorkflowComponents-Arguments-NodeExtensions-Add`<T>-Lidsvaldr-WorkflowComponents-Arguments-NodeInput,`T,System-Boolean-'></a>
+### Add\`\<T>(input,constant,exhaustible) `method` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-NodeExtensions-Add`<T>-Lidsvaldr-WorkflowComponents-Arguments-NodeInput,`T,System-Boolean- 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -860,7 +860,7 @@ Adds new constant input source to list of input sources for specified input enti
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | input | [Lidsvaldr.WorkflowComponents.Arguments.NodeInput](#T-Lidsvaldr-WorkflowComponents-Arguments-NodeInput 'Lidsvaldr.WorkflowComponents.Arguments.NodeInput') | Node input entity. |
-| constant | [\`\`0](#T-``0 '``0') | Value of constant. |
+| constant | [\`T](#T-`T '`T') | Value of constant. |
 | exhaustible | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | Configures whether source will be exhaustible. |
 
 ##### Generic Types
@@ -869,8 +869,8 @@ Adds new constant input source to list of input sources for specified input enti
 | ---- | ----------- |
 | T | Type of constant value. |
 
-<a name='M-Lidsvaldr-WorkflowComponents-Arguments-NodeExtensions-Add`<T>-Lidsvaldr-WorkflowComponents-Arguments-NodeInput,System-Collections-Generic-IEnumerable{``0},System-Boolean-'></a>
-### Add\`\<T>(input,collection,exhaustible) `method` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-NodeExtensions-Add`<T>-Lidsvaldr-WorkflowComponents-Arguments-NodeInput,System-Collections-Generic-IEnumerable{``0},System-Boolean- 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-Lidsvaldr-WorkflowComponents-Arguments-NodeExtensions-Add`<T>-Lidsvaldr-WorkflowComponents-Arguments-NodeInput,System-Collections-Generic-IEnumerable{`T},System-Boolean-'></a>
+### Add\`\<T>(input,collection,exhaustible) `method` [#](#M-Lidsvaldr-WorkflowComponents-Arguments-NodeExtensions-Add`<T>-Lidsvaldr-WorkflowComponents-Arguments-NodeInput,System-Collections-Generic-IEnumerable{`T},System-Boolean- 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -881,7 +881,7 @@ Adds new enumerable input source to list of input sources for specified input en
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | input | [Lidsvaldr.WorkflowComponents.Arguments.NodeInput](#T-Lidsvaldr-WorkflowComponents-Arguments-NodeInput 'Lidsvaldr.WorkflowComponents.Arguments.NodeInput') | Node input entity. |
-| collection | [System.Collections.Generic.IEnumerable{\`\`0}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IEnumerable 'System.Collections.Generic.IEnumerable{``0}') | Value of collection. |
+| collection | [System.Collections.Generic.IEnumerable{\`T}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IEnumerable 'System.Collections.Generic.IEnumerable{`T}') | Value of collection. |
 | exhaustible | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | Configures whether source will be exhaustible. |
 
 ##### Generic Types
@@ -1335,8 +1335,8 @@ True if queue is empty or false otherwise.
 
 This method has no parameters.
 
-<a name='M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-TryDequeue-`0@-'></a>
-### TryDequeue(value) `method` [#](#M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-TryDequeue-`0@- 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-TryDequeue-T@-'></a>
+### TryDequeue(value) `method` [#](#M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-TryDequeue-T@- 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -1350,10 +1350,10 @@ True if value was successfully dequeued or false otherwise.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| value | [\`0@](#T-`0@ '`0@') | Output parameter for dequeued value. |
+| value | [T@](#T-T@ 'T@') | Output parameter for dequeued value. |
 
-<a name='M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-TryEnqueue-`0-'></a>
-### TryEnqueue(value) `method` [#](#M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-TryEnqueue-`0- 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-TryEnqueue-T-'></a>
+### TryEnqueue(value) `method` [#](#M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-TryEnqueue-T- 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -1367,7 +1367,7 @@ True if value was successfully enqueue or false otherwise.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| value | [\`0](#T-`0 '`0') | Value to enqueue. |
+| value | [T](#T-T 'T') | Value to enqueue. |
 
 <a name='T-Lidsvaldr-WorkflowComponents-Arguments-OutputSource'></a>
 ## OutputSource [#](#T-Lidsvaldr-WorkflowComponents-Arguments-OutputSource 'Go To Here') [=](#contents 'Back To Contents')
