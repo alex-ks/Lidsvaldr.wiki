@@ -5,7 +5,7 @@
   - [Exhaustible](#P-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource<T>-Exhaustible 'Lidsvaldr.WorkflowComponents.Abstracts.AbstractValueSource<T>.Exhaustible')
   - [IsExhausted](#P-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource<T>-IsExhausted 'Lidsvaldr.WorkflowComponents.Abstracts.AbstractValueSource<T>.IsExhausted')
   - [IsValueReady](#P-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource<T>-IsValueReady 'Lidsvaldr.WorkflowComponents.Abstracts.AbstractValueSource<T>.IsValueReady')
-  - [Lidsvaldr#WorkflowComponents#IValueSource#ValueType](#P-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource<T>-Lidsvaldr#WorkflowComponents#IValueSource#ValueType 'Lidsvaldr.WorkflowComponents.Abstracts.AbstractValueSource<T>.Lidsvaldr#WorkflowComponents#IValueSource#ValueType')
+  - [Lidsvaldr.WorkflowComponents.IValueSource.ValueType](#P-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource<T>-Lidsvaldr.WorkflowComponents.IValueSource.ValueType 'Lidsvaldr.WorkflowComponents.Abstracts.AbstractValueSource<T>.Lidsvaldr.WorkflowComponents.IValueSource.ValueType')
   - [Pull(value)](#M-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource<T>-Pull-`0@- 'Lidsvaldr.WorkflowComponents.Abstracts.AbstractValueSource<T>.Pull(`0@)')
 - [ComponentsResources](#T-Lidsvaldr-WorkflowComponents-ComponentsResources 'Lidsvaldr.WorkflowComponents.ComponentsResources')
   - [Culture](#P-Lidsvaldr-WorkflowComponents-ComponentsResources-Culture 'Lidsvaldr.WorkflowComponents.ComponentsResources.Culture')
@@ -189,8 +189,8 @@ Indicates whether source value is exhausted.
 
 Indicates whether source value is ready to be pulled.
 
-<a name='P-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource<T>-Lidsvaldr#WorkflowComponents#IValueSource#ValueType'></a>
-### Lidsvaldr#WorkflowComponents#IValueSource#ValueType `property` [#](#P-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource<T>-Lidsvaldr#WorkflowComponents#IValueSource#ValueType 'Go To Here') [=](#contents 'Back To Contents')
+<a name='P-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource<T>-Lidsvaldr.WorkflowComponents.IValueSource.ValueType'></a>
+### Lidsvaldr.WorkflowComponents.IValueSource.ValueType `property` [#](#P-Lidsvaldr-WorkflowComponents-Abstracts-AbstractValueSource<T>-Lidsvaldr.WorkflowComponents.IValueSource.ValueType 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
