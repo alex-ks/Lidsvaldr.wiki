@@ -211,7 +211,7 @@ True if value was successfully extracted or false otherwise.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| value | [T@](#T-T@ 'T@') | Output parameter for pulled value. |
+| value | [out T](#T-T@ 'T@') | Output parameter for pulled value. |
 
 <a name='T-Lidsvaldr-WorkflowComponents-ComponentsResources'></a>
 ## ComponentsResources [#](#T-Lidsvaldr-WorkflowComponents-ComponentsResources 'Go To Here') [=](#contents 'Back To Contents')
@@ -354,7 +354,7 @@ True if value was successfully extracted or false otherwise.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| value | [T@](#T-T@ 'T@') | Output parameter for pulled value. |
+| value | [out T](#T-T@ 'T@') | Output parameter for pulled value. |
 
 <a name='T-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T>'></a>
 ## EnumerableSource\<T> [#](#T-Lidsvaldr-WorkflowComponents-Arguments-EnumerableSource<T> 'Go To Here') [=](#contents 'Back To Contents')
@@ -451,7 +451,7 @@ True if value was successfully extracted or false otherwise.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| value | [T@](#T-T@ 'T@') | Output parameter for pulled value. |
+| value | [out T](#T-T@ 'T@') | Output parameter for pulled value. |
 
 <a name='T-Lidsvaldr-WorkflowComponents-Utility-ExecutionException'></a>
 ## ExecutionException [#](#T-Lidsvaldr-WorkflowComponents-Utility-ExecutionException 'Go To Here') [=](#contents 'Back To Contents')
@@ -1350,7 +1350,7 @@ True if value was successfully dequeued or false otherwise.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| value | [T@](#T-T@ 'T@') | Output parameter for dequeued value. |
+| value | [out T](#T-T@ 'T@') | Output parameter for dequeued value. |
 
 <a name='M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-TryEnqueue-T-'></a>
 ### TryEnqueue(value) `method` [#](#M-Lidsvaldr-WorkflowComponents-Utility-NotifyingQueue<T>-TryEnqueue-T- 'Go To Here') [=](#contents 'Back To Contents')
