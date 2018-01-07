@@ -50,7 +50,7 @@
   - [Item](#P-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>-Item-System-Int32- 'Lidsvaldr.WorkflowComponents.Utility.NodeArgumentArray<T>.Item(System.Int32)')
   - [Length](#P-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>-Length 'Lidsvaldr.WorkflowComponents.Utility.NodeArgumentArray<T>.Length')
   - [GetEnumerator()](#M-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>-GetEnumerator 'Lidsvaldr.WorkflowComponents.Utility.NodeArgumentArray<T>.GetEnumerator')
-  - [System#Collections#IEnumerable#GetEnumerator()](#M-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>-System#Collections#IEnumerable#GetEnumerator 'Lidsvaldr.WorkflowComponents.Utility.NodeArgumentArray<T>.System#Collections#IEnumerable#GetEnumerator')
+  - [System.Collections.IEnumerable.GetEnumerator()](#M-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>-System.Collections.IEnumerable.GetEnumerator 'Lidsvaldr.WorkflowComponents.Utility.NodeArgumentArray<T>.System.Collections.IEnumerable.GetEnumerator')
 - [NodeExecuter](#T-Lidsvaldr-WorkflowComponents-Executer-NodeExecuter 'Lidsvaldr.WorkflowComponents.Executer.NodeExecuter')
   - [#ctor(d,threadLimit,name)](#M-Lidsvaldr-WorkflowComponents-Executer-NodeExecuter-#ctor-System-Delegate,System-Int32,System-String- 'Lidsvaldr.WorkflowComponents.Executer.NodeExecuter.#ctor(System.Delegate,System.Int32,System.String)')
   - [_activeTasks](#F-Lidsvaldr-WorkflowComponents-Executer-NodeExecuter-_activeTasks 'Lidsvaldr.WorkflowComponents.Executer.NodeExecuter._activeTasks')
@@ -632,8 +632,8 @@ Typed enumerator of node argument array.
 
 This method has no parameters.
 
-<a name='M-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>-System#Collections#IEnumerable#GetEnumerator'></a>
-### System#Collections#IEnumerable#GetEnumerator() `method` [#](#M-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>-System#Collections#IEnumerable#GetEnumerator 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>-System.Collections.IEnumerable.GetEnumerator'></a>
+### System.Collections.IEnumerable.GetEnumerator() `method` [#](#M-Lidsvaldr-WorkflowComponents-Utility-NodeArgumentArray<T>-System.Collections.IEnumerable.GetEnumerator 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
