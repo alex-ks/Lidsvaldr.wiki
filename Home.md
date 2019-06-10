@@ -1,2 +1,2 @@
 Welcome to the Liðsvaldr wiki!
-<img src="http://ccfit.nsu.ru/~komissarov/Lidsvaldr_small.svg" width="4%" height="4%">
+<img src="https://github.com/alex-ks/Lidsvaldr/blob/master/Lidsvaldr_small.svg" width="4%" height="4%">
